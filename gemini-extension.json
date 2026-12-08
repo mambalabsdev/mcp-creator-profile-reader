@@ -1,0 +1,25 @@
+{
+  "name": "mcp-creator-profile-reader",
+  "version": "1.2.1",
+  "description": "MCP server for the Mamba Labs Influencer Profile Scraper actor on Apify. Creator handles or profile URLs in, one profile row out per creator.",
+  "mcpServers": {
+    "mcp-creator-profile-reader": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-creator-profile-reader"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
