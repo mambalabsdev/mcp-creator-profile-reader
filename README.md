@@ -34,7 +34,7 @@ Get an Apify token at [console.apify.com/account/integrations](https://console.a
 
 ### `read_influencer_profiles`
 
-Read influencer profiles by handle across seven platforms: followers, engagement, bio, and bio link.
+Read influencer profiles by handle across seven platforms: followers, engagement, bio, bio link, public business or manager email, and `best_contact` with `best_contact_type`, the contact route to use first (business email, else manager email, else bio link).
 
 | Input | Type | Required | Notes |
 | --- | --- | --- | --- |
