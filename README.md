@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Influencer Profile Scraper](https://apify.com/mambalabs/creator-profile-reader) actor on Apify.
 
+![Influencer Profile Scraper output sample](docs/screenshots/creator-profile-reader.png)
+
 Creator handles or profile URLs in, one profile row out per creator.
 
 ## Install
